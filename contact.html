@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — TK Design</title>
+  <meta name="description" content="Contact LLC TK Design (IFZA). Office: Business Bay, Citadel Tower, Dubai." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="TK Design">
+      <img src="assets/logo.webp" alt="TK Design logo" />
+      <div class="brand__name">
+        <strong>TK DESIGN</strong>
+        <span>LLC • IFZA</span>
+      </div>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="" href="index.html">Home</a>
+<a class="" href="services.html">Services</a>
+<a class="" href="projects.html">Projects</a>
+<a class="" href="process.html">Process</a>
+<a class="" href="about.html">About</a>
+      <a class="cta" href="contact.html">Contact</a>
+      <a class="lang" href="ar/contact.html" hreflang="ar" lang="ar" dir="rtl">AR</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu">☰</button>
+  </div>
+  <div class="mobile" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="process.html">Process</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="lang" href="ar/contact.html" hreflang="ar" lang="ar" dir="rtl">AR</a>
+  </div>
+</header>
+
+<main>
+  <section class="pagehead">
+    <div class="container">
+      <p class="kicker">Contact</p>
+      <h1>Tell us about your project</h1>
+      <p class="lead">We respond with next steps, timeline expectations, and a proposal structure.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split">
+      <div class="card">
+        <h2>Inquiry form</h2>
+        <form class="form" action="#" method="post" onsubmit="return fakeSubmit(event)">
+          <label>Full name
+            <input required type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>Email
+            <input required type="email" name="email" placeholder="name@email.com" />
+          </label>
+          <label>Project type
+            <select name="type">
+              <option>Villa</option>
+              <option>Residential Community / Masterplan</option>
+              <option>Mixed-use / Hospitality</option>
+              <option>Commercial</option>
+              <option>Consulting</option>
+            </select>
+          </label>
+          <label>Message
+            <textarea required name="message" rows="5" placeholder="Location, plot/area, status, target timeline, what you need from us."></textarea>
+          </label>
+          <button class="btn" type="submit">Send</button>
+          <p class="note" id="formNote" style="margin-top:10px;"></p>
+        </form>
+      </div>
+
+      <div>
+        <div class="card">
+          <h2>Office</h2>
+          <p class="lead" style="margin-bottom:10px;">Business Bay, Citadel Tower, Dubai</p>
+          <p class="note">LLC TK Design (IFZA)</p>
+          <p class="note">
+            Email: <a href="#">info@tkdesign.ae</a><br/>
+            WhatsApp: <a href="#">+971 XX XXX XXXX</a>
+          </p>
+          <p class="note">For NDA portfolio, write: “NDA portfolio request”.</p>
+        </div>
+        <div class="mapCard" style="margin-top:16px;">
+  <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+    src="https://www.google.com/maps?q=Citadel+Tower+Business+Bay+Dubai&output=embed"
+    aria-label="Google Map - Citadel Tower, Business Bay"></iframe>
+</div>
+<div class="hero__card" style="margin-top:16px;">
+          <div class="placeholder" style="height:420px;"><span>Map / office photo</span></div>
+          <div class="hero__card__caption">Replace this block with Google Maps embed if required.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <div class="brand">
+        <img src="assets/logo.webp" alt="TK Design logo" />
+        <div class="brand__name">
+          <strong>TK DESIGN</strong>
+          <span>Architecture • Masterplanning • Design Studio</span>
+        </div>
+      </div>
+      <p class="small" style="margin-top:10px;">LLC TK Design (IFZA). Office: Business Bay, Citadel Tower, Dubai, UAE.</p>
+    </div>
+    <div>
+      <h4>Office</h4>
+      <p class="small">Business Bay<br/>Citadel Tower<br/>Dubai, UAE</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p class="small">
+        Email: <a href="#">info@tkdesign.ae</a><br/>
+        WhatsApp: <a href="#">+971 XX XXX XXXX</a>
+      </p>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span class="small">© <span id="year"></span> TK Design. All rights reserved.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

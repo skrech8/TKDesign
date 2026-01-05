@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — TK Design</title>
+  <meta name="description" content="Selected work: villas, masterplans, large-scale projects, and interiors. NDA portfolio available on request." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="TK Design">
+      <img src="assets/logo.webp" alt="TK Design logo" />
+      <div class="brand__name">
+        <strong>TK DESIGN</strong>
+        <span>LLC • IFZA</span>
+      </div>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="" href="index.html">Home</a>
+<a class="" href="services.html">Services</a>
+<a class="active" href="projects.html">Projects</a>
+<a class="" href="process.html">Process</a>
+<a class="" href="about.html">About</a>
+      <a class="cta" href="contact.html">Contact</a>
+      <a class="lang" href="ar/projects.html" hreflang="ar" lang="ar" dir="rtl">AR</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu">☰</button>
+  </div>
+  <div class="mobile" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="process.html">Process</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="lang" href="ar/projects.html" hreflang="ar" lang="ar" dir="rtl">AR</a>
+  </div>
+</header>
+
+<main>
+  <section class="pagehead">
+    <div class="container">
+      <p class="kicker">Selected work</p>
+      <h1>Projects</h1>
+      <p class="lead">A curated selection. For NDA projects, request an extended portfolio pack.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="villa">Villas</button>
+        <button class="chip" data-filter="masterplan">Masterplans</button>
+        <button class="chip" data-filter="large">Large-scale</button>
+        <button class="chip" data-filter="interior">Interiors</button>
+      </div>
+
+      <div class="grid" id="projectGrid">
+        <a class="tile" href="contact.html" data-tag="villa">
+          <div class="placeholder"><span>Villa — Dubai<br/>Replace with your image</span></div>
+          <div class="tile__meta"><strong>Private Villa</strong><span>Concept → Approvals → Supervision</span></div>
+        </a>
+        <a class="tile" href="contact.html" data-tag="masterplan">
+          <div class="placeholder"><span>Community Masterplan<br/>Middle East</span></div>
+          <div class="tile__meta"><strong>Residential District</strong><span>Massing • Phasing • Guidelines</span></div>
+        </a>
+        <a class="tile" href="contact.html" data-tag="large">
+          <div class="placeholder"><span>Large-scale / Mixed-use</span></div>
+          <div class="tile__meta"><strong>Mixed-use Development</strong><span>Architecture • Coordination</span></div>
+        </a>
+        <a class="tile" href="contact.html" data-tag="interior">
+          <div class="placeholder"><span>Interior Design</span></div>
+          <div class="tile__meta"><strong>Residential Interiors</strong><span>FF&E • Specs • Tender</span></div>
+        </a>
+      </div>
+
+      <div style="margin-top:18px;">
+        <a class="btn btn--ghost" href="contact.html">Request NDA portfolio</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <div class="brand">
+        <img src="assets/logo.webp" alt="TK Design logo" />
+        <div class="brand__name">
+          <strong>TK DESIGN</strong>
+          <span>Architecture • Masterplanning • Design Studio</span>
+        </div>
+      </div>
+      <p class="small" style="margin-top:10px;">LLC TK Design (IFZA). Office: Business Bay, Citadel Tower, Dubai, UAE.</p>
+    </div>
+    <div>
+      <h4>Office</h4>
+      <p class="small">Business Bay<br/>Citadel Tower<br/>Dubai, UAE</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p class="small">
+        Email: <a href="#">info@tkdesign.ae</a><br/>
+        WhatsApp: <a href="#">+971 XX XXX XXXX</a>
+      </p>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span class="small">© <span id="year"></span> TK Design. All rights reserved.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

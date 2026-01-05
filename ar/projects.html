@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>المشاريع — TK Design</title>
+  <meta name="description" content="أعمال مختارة: فلل، مخططات رئيسية، مشاريع كبرى، وتصميم داخلي. أعمال NDA عند الطلب." />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body class="rtl">
+<canvas id="bgCanvas"></canvas>
+
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="TK Design">
+      <img src="../assets/logo.webp" alt="TK Design logo" />
+      <div class="brand__name">
+        <strong>TK DESIGN</strong>
+        <span>LLC • IFZA</span>
+      </div>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="" href="index.html">الرئيسية</a>
+<a class="" href="services.html">الخدمات</a>
+<a class="active" href="projects.html">المشاريع</a>
+<a class="" href="process.html">المنهجية</a>
+<a class="" href="about.html">من نحن</a>
+      <a class="cta" href="contact.html">تواصل</a>
+      <a class="lang" href="../projects.html" hreflang="en" lang="en" dir="ltr">EN</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu">☰</button>
+  </div>
+  <div class="mobile" id="mobileNav">
+    <a href="index.html">الرئيسية</a>
+    <a href="services.html">الخدمات</a>
+    <a href="projects.html">المشاريع</a>
+    <a href="process.html">المنهجية</a>
+    <a href="about.html">من نحن</a>
+    <a href="contact.html">تواصل</a>
+    <a class="lang" href="../projects.html" hreflang="en" lang="en" dir="ltr">EN</a>
+  </div>
+</header>
+
+<main>
+  <section class="pagehead">
+    <div class="container">
+      <p class="kicker">أعمال مختارة</p>
+      <h1>المشاريع</h1>
+      <p class="lead">مجموعة مختارة. للمشاريع تحت NDA، اطلب حزمة بورتفوليو موسعة.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters">
+        <button class="chip is-active" data-filter="all">الكل</button>
+        <button class="chip" data-filter="villa">فلل</button>
+        <button class="chip" data-filter="masterplan">مخططات</button>
+        <button class="chip" data-filter="large">مشاريع كبرى</button>
+        <button class="chip" data-filter="interior">تصميم داخلي</button>
+      </div>
+
+      <div class="grid" id="projectGrid">
+        <a class="tile" href="contact.html" data-tag="villa">
+          <div class="placeholder"><span>فيلا — دبي<br/>استبدال الصورة</span></div>
+          <div class="tile__meta"><strong>فيلا خاصة</strong><span>مفهوم → اعتمادات → إشراف</span></div>
+        </a>
+        <a class="tile" href="contact.html" data-tag="masterplan">
+          <div class="placeholder"><span>مخطط مجتمع<br/>الشرق الأوسط</span></div>
+          <div class="tile__meta"><strong>حي سكني</strong><span>تشكيل • مراحل • إرشادات</span></div>
+        </a>
+        <a class="tile" href="contact.html" data-tag="large">
+          <div class="placeholder"><span>مشروع متعدد الاستخدامات</span></div>
+          <div class="tile__meta"><strong>تطوير كبير</strong><span>عمارة • تنسيق</span></div>
+        </a>
+        <a class="tile" href="contact.html" data-tag="interior">
+          <div class="placeholder"><span>تصميم داخلي</span></div>
+          <div class="tile__meta"><strong>مساحات سكنية</strong><span>FF&E • مواصفات • مناقصة</span></div>
+        </a>
+      </div>
+
+      <div style="margin-top:18px;">
+        <a class="btn btn--ghost" href="contact.html">طلب بورتفوليو NDA</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__bottom">
+    <span class="small">© <span id="year"></span> TK Design.</span>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
